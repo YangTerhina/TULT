@@ -1,0 +1,7 @@
+TULT CONNECT — PROTOTIPE SMART CAMPUS
+
+Buka index.html di browser untuk mencoba aplikasi. Seluruh fitur berjalan lokal (simulasi), tidak membutuhkan server. Penyimpanan lokal bergantung pada browser. Untuk memasang di iPhone, unggah index.html, manifest.webmanifest, icon.png dan sw.js ke root repository GitHub publik. Pada Settings > Pages, pilih Deploy from a branch, main, / (root), Save. Buka URL Pages yang ditampilkan lewat Safari. Ketuk Share > Add to Home Screen. Setelah halaman berhasil dimuat, service worker memungkinkan akses offline di browser yang mendukung. Mode Pengguna/Pengelola hanya pemisah antarmuka, bukan autentikasi. Tidak ada kontrol aktual fasilitas.
+
+Alur demo: Pengguna > pilih ruang > buat laporan. Pengelola > Pemeliharaan > tanggapi laporan. Pengelola > Alarm > buka detail > konfirmasi > buat work order > periksa ruang > jalankan evaluasi otomatis jika kondisi memenuhi syarat > Pemeliharaan > kelola pekerjaan dan isi bukti > Alarm > verifikasi & tutup. Mode Energi memungkinkan mengubah jumlah ruang, daya, jam, hari, efektivitas dan tarif opsional. Gunakan Info untuk ekspor JSON atau reset data.
+
+Dasar: laporan TULT BAB IV revisi, Polban 2026. Semua kondisi dan angka operasional merupakan simulasi. Ambang lux 250–750 adalah tambahan ilustratif yang perlu validasi, bukan standar yang diklaim dari laporan.
